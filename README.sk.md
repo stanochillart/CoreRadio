@@ -34,4 +34,6 @@ Nie je to streamovacia služba s vlastným katalógom. Nevlastní rádiá. Neukl
 
 **[Stiahnuť CoreRadio](https://github.com/stanochillart/CoreRadio/releases/download/v1.2/CoreRadio-1.2.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

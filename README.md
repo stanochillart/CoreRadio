@@ -34,4 +34,6 @@ This is not a streaming service with its own catalogue. It does not own the stat
 
 **[Download CoreRadio](https://github.com/stanochillart/CoreRadio/releases/download/v1.2/CoreRadio-1.2.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
